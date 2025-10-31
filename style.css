@@ -3,6 +3,60 @@
     padding: 0;
     box-sizing: border-box;
 }
+:root{
+    --white: 255, 255, 255;
+    --navy950: 10, 12, 28;
+    --blue950: 27, 25, 55;
+    --purple500: 171, 92, 219;
+}
+
+html, body{
+    height: 100%;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+main{
+    width: 327px;
+}
+
+.image-container{
+    background-color: rgb(var(--purple500));
+    background-image: url("./images/image-header-mobile.jpg");
+    background-size: cover;
+    height: 200px;
+    width: 100%;
+}
+.text-container{
+    display: flex;
+    flex-direction: column;
+    padding: 24px 32px;
+    gap: 40px;
+
+    align-items: center;
+}
+.text__content{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+
+.item-container{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+
+    align-items: center;
+}
+.item{
+    display: flex;
+    flex-direction: column;
+}
+
 .attribution { 
     font-size: 11px; 
     text-align: center; 
