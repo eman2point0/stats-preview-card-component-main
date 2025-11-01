@@ -122,3 +122,37 @@ main{
 .attribution a { 
     color: hsl(228, 45%, 44%);
  }
+
+ @media (min-width: 768px) {
+    main{
+        width: 564px;
+        height: 884px;
+        text-align: start;
+    }  
+    .image-container{
+        width: 564px;
+        height: 442px;
+    }
+    .text-container{
+        text-align: start;
+        align-items: flex-start;
+        padding: 64px 80px;
+        gap: 72px;
+    }
+    .text__content{
+        gap: 24px;
+    }
+    .text__title{
+        font-weight: 700;
+        font-size: 36px;
+        line-height: 125%;
+        letter-spacing: 0px;
+    }
+    .text__description{
+        width: 374px;
+    }
+    .item-container{
+        flex-direction: row;
+        gap: 64px;
+    }
+ }
